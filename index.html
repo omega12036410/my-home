@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="자기소개 홈페이지" />
+  <title>포트폴리오</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 헤더 / 히어로 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="avatar-wrap">
+        <img id="avatar" src="" alt="프로필 사진" class="avatar" />
+        <div class="avatar-placeholder" id="avatarPlaceholder">👤</div>
+      </div>
+      <h1 id="heroName"></h1>
+      <p id="heroTitle" class="badge"></p>
+      <p id="heroTagline" class="tagline"></p>
+      <div id="socialLinks" class="social-links"></div>
+    </div>
+  </header>
+
+  <!-- 메인 콘텐츠 -->
+  <main class="container">
+
+    <!-- 소개 섹션 -->
+    <section id="about" class="scroll-section">
+      <div class="card">
+        <h2 class="section-title">안녕하세요 👋</h2>
+        <p id="aboutText"></p>
+      </div>
+      <div class="card" id="educationCard">
+        <h2 class="section-title">학력</h2>
+        <div id="educationList"></div>
+      </div>
+    </section>
+
+    <!-- 기술 섹션 -->
+    <section id="skills" class="scroll-section">
+      <h2 class="scroll-section-title">기술 스택</h2>
+      <div id="skillGroups"></div>
+    </section>
+
+    <!-- 경력 섹션 -->
+    <section id="career" class="scroll-section">
+      <h2 class="scroll-section-title">경력</h2>
+      <div id="careerList"></div>
+    </section>
+
+    <!-- 연락처 섹션 -->
+    <section id="contact" class="scroll-section">
+      <h2 class="scroll-section-title">연락처</h2>
+      <div class="card">
+        <ul id="contactList" class="contact-list"></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 맨 위로 버튼 -->
+  <button id="backToTop" class="back-to-top" aria-label="맨 위로">↑</button>
+
+  <footer class="footer">
+    <p id="footerName"></p>
+  </footer>
+
+  <script src="profile.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
